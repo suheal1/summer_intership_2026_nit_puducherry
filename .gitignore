@@ -1,0 +1,26 @@
+# Virtual environments
+yolov7/yolov7_env/
+yolov7_env/
+.venv/
+venv/
+
+# Large Datasets
+yolov7/elephant_dataset/
+elephant_dataset/
+
+# Pre-trained weights and models
+yolov7/*.pt
+*.pt
+*.onnx
+*.engine
+*.trt
+*.weights
+
+# Python caches and outputs
+__pycache__/
+**/__pycache__/
+*.py[cod]
+yolov7/runs/
+runs/
+.idea/
+.vscode/
